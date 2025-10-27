@@ -41,17 +41,15 @@ require (
 	github.com/logrusorgru/aurora/v3 v3.0.0
 	github.com/sirupsen/logrus v1.9.3
 	golang.org/x/sys v0.21.0 // indirect
-
 )
 
 // runtime dependencies (security)
 require (
 	github.com/MicahParks/keyfunc/v2 v2.1.0
-	github.com/golang-jwt/jwt/v5 v5.2.1
+	github.com/golang-jwt/jwt/v5 v5.2.2
 	github.com/oxisto/oauth2go v0.14.0
 	golang.org/x/crypto v0.24.0 // indirect
 	golang.org/x/oauth2 v0.21.0
-
 )
 
 // runtime dependencies (rpc)
@@ -68,7 +66,6 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20240528184218-531527333157 // indirect
 	google.golang.org/grpc v1.65.0
 	google.golang.org/protobuf v1.34.1
-
 )
 
 // runtime dependencies (storage)
@@ -90,7 +87,6 @@ require (
 	modernc.org/mathutil v1.5.0 // indirect
 	modernc.org/memory v1.5.0 // indirect
 	modernc.org/sqlite v1.23.1 // indirect
-
 )
 
 // runtime dependencies (config, cli)
@@ -114,7 +110,6 @@ require (
 	golang.org/x/exp v0.0.0-20231110203233-9a3e6036ecaa // indirect
 	golang.org/x/text v0.16.0
 	gopkg.in/ini.v1 v1.67.0 // indirect
-
 )
 
 // runtime dependencies (Azure)
@@ -136,7 +131,6 @@ require (
 	github.com/kylelemons/godebug v1.1.0 // indirect
 	github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c // indirect
 	golang.org/x/net v0.26.0 // indirect
-
 )
 
 // runtime dependencies (AWS)
@@ -162,7 +156,6 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sts v1.30.1
 	github.com/aws/smithy-go v1.20.3
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
-
 )
 
 // runtime dependencies (k8s)
@@ -207,7 +200,6 @@ require (
 	github.com/shopspring/decimal v1.3.1 // indirect
 	go.etcd.io/bbolt v1.3.8 // indirect
 	golang.org/x/time v0.5.0 // indirect
-
 )
 
 // testing dependencies (core)
@@ -217,7 +209,6 @@ require (
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
 	github.com/stretchr/testify v1.9.0
 	gopkg.in/yaml.v3 v3.0.1 // indirect
-
 )
 
 // tools dependencies
@@ -228,5 +219,4 @@ require (
 	github.com/lyft/protoc-gen-star v0.6.1 // indirect
 	github.com/oxisto/owl2proto v0.1.4
 	github.com/srikrsna/protoc-gen-gotag v1.0.0
-
 )
